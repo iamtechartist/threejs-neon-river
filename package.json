@@ -1,0 +1,19 @@
+{
+  "name": "threejs-neon-river",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A boatman on a night river between neon-veined trees, with a great glowing ray overhead, in three.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.5"
+  }
+}
